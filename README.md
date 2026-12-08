@@ -41,7 +41,7 @@ python -m pip install -e .
 ## Problems Solved
 
 - **Rayleigh-Bénard convection (RBC)** in 2D/3D using FNO, with datasets generated via the pseudo-spectral solver [Dedalus](https://dedalus-project.readthedocs.io/en/latest/) for 2D and [pySDC](https://zenodo.org/records/15196003) for 3D.
-- **Particle-In-Cell (NEOPIC)** (1D/2D/3D) algorithm using FNO for electric field prediction.
+- **Particle-In-Cell (NEOPIC)** (1D/2D/3D) algorithm using FNO for electric field prediction. Further developments (from 08.12.2026) for NEOPIC will be maintained in [NEOPIC-framework/neopic](https://github.com/NEOPIC-framework/neopic).
 
 ## 🚀 Distributed Data Parallel (DDP) Training
 
