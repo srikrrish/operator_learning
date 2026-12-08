@@ -4,6 +4,10 @@
 
 This repository contains implementations, experimental scripts, and documentation related to **operator learning**—a machine learning paradigm focused on learning mappings between infinite-dimensional function spaces, such as solving parametric partial differential equations (PDEs) using neural operators like the [Fourier Neural Operator (FNO)](https://arxiv.org/pdf/2010.08895).
 
+> [!NOTE]
+> Development of **NEOPIC** (neural operators acting on particles for kinetic plasma simulations) continues at
+> [NEOPIC-framework/neopic](https://github.com/NEOPIC-framework/neopic). The NEOPIC code in this repository is no longer updated.
+
 ---
 
 ## Installation
